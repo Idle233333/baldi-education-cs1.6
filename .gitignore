@@ -1,0 +1,30 @@
+# Keep local game data and build outputs out of the source tree
+/*
+!/.gitignore
+!/README.md
+!/THIRD_PARTY.md
+!/outputs/
+!/work/
+/work/*
+!/work/*.py
+/outputs/*
+!/outputs/baldi-original-port/
+/outputs/baldi-original-port/*
+!/outputs/baldi-original-port/licenses/
+!/outputs/baldi-original-port/source/
+/outputs/baldi-original-port/source/**
+!/outputs/baldi-original-port/source/map/
+!/outputs/baldi-original-port/source/ui/
+!/outputs/baldi-original-port/source/ui/smoke/
+!/outputs/baldi-original-port/source/**/*.sma
+!/outputs/baldi-original-port/source/**/*.inc
+!/outputs/baldi-original-port/source/**/*.cjs
+!/outputs/baldi-original-port/source/**/*.py
+!/outputs/baldi-original-port/source/**/*.h
+!/outputs/baldi-original-port/source/**/*.c
+!/outputs/baldi-original-port/source/**/*.cpp
+
+# Local scene exports
+baldi_*_scene.inc
+baldi_flow_audio.inc
+school-data.h

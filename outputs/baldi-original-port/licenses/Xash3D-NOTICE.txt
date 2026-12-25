@@ -1,0 +1,4 @@
+Xash3D FWGS upstream source: https://github.com/FWGS/xash3d-fwgs
+Downloaded official continuous win32-i386 release on 2026-12-10; version 0.21 (4271 f31b8c3).
+The current upstream root does not expose a single repository-level LICENSE/COPYING file. Consult the per-file notices and dependency licenses in the source before redistributing. This notice is not a substitute license.
+The binaries are unmodified; debug symbols and unused development utilities were omitted from the local runtime.
