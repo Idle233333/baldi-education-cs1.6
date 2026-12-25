@@ -1,8 +1,8 @@
 # Baldi’s Basics × CS 1.6
 
-七本笔记，一把 AWP，校长还在管我跑步
+七本笔记，一把 AWP，校长还在管我跑步🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣
 
-Seven notebooks, one AWP, and the principal still thinks running is the problem
+Seven notebooks, one AWP, and the principal still thinks running is the problem🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣
 
 **仅含移植源码** · **Source only** · Windows x86 · Xash3D FWGS · AMX Mod X
 
