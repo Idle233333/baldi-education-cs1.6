@@ -1,9 +1,12 @@
+**此项目使用了AI辅助制作，仅供娱乐，轻喷🙏🙏🙏**
+
+**This project was made with AI assistance, just for fun, please go easy on it🙏🙏🙏**
+
 # Baldi’s Basics × CS 1.6
 
-七本笔记，一把 AWP，校长还在管我跑步🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣
+七本笔记，一把 AWP，校长还在管我跑步🤣🤣🤣
 
-Seven notebooks, one AWP, and the principal still thinks running is the problem🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣
-
+Seven notebooks, one AWP, and the principal still thinks running is the problem🤣🤣🤣
 **仅含移植源码** · **Source only** · Windows x86 · Xash3D FWGS · AMX Mod X
 
 这个非官方项目把《巴迪的基础教育》Classic 1.4.3 的答题、追逐和逃生流程接到 CS 1.6 上，移动、射击、换弹和买枪由 CS 处理
